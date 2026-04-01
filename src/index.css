@@ -1,0 +1,226 @@
+/* This file defines the shared global styles for the frontend. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --amz-dark-blue: #2d241f;
+  --amz-light-blue: #f6eee7;
+  --amz-yellow: #f16436;
+  --amz-yellow-hover: #d85228;
+  --amz-orange: #ff9465;
+  --amz-bg: #ede8e2;
+  --amz-white: #ffffff;
+  --amz-text: #201a17;
+  --amz-text-light: #776a63;
+  --amz-border: #e8dbd0;
+  --amz-link: #c7562d;
+  --amz-link-hover: #a74421;
+  --amz-success: #1f8a60;
+  --amz-danger: #c84f32;
+  --surface-soft: #fcf7f2;
+
+  --shadow-sm: 0 10px 24px rgba(85, 57, 37, 0.06);
+  --shadow-md: 0 18px 40px rgba(85, 57, 37, 0.1);
+  --shadow-lg: 0 24px 60px rgba(85, 57, 37, 0.14);
+
+  --radius-sm: 12px;
+  --radius-md: 22px;
+  --radius-lg: 32px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(241, 100, 54, 0.07), transparent 26%),
+    linear-gradient(180deg, #e19548, #ec8a12 30%, #ee8c1c 100%);
+  color: var(--amz-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--amz-link);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--amz-link-hover);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1440px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.page-container {
+  min-height: calc(100vh - 96px);
+  padding: 28px 0 40px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid rgba(201, 173, 153, 0.22);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--amz-yellow), #f38155);
+  color: white;
+  box-shadow: 0 8px 18px rgba(241, 100, 54, 0.22);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--amz-yellow-hover), #e46b3d);
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-secondary {
+  background-color: rgba(255, 255, 255, 0.82);
+  color: var(--amz-text);
+  border-color: rgba(201, 173, 153, 0.28);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-soft);
+}
+
+.btn-danger {
+  background-color: var(--amz-danger);
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #b84328;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--amz-text);
+}
+
+.input-field {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid rgba(201, 173, 153, 0.3);
+  border-radius: 16px;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: rgba(252, 247, 242, 0.88);
+  color: var(--amz-text);
+}
+
+.input-field:focus {
+  outline: none;
+  background-color: white;
+  border-color: rgba(199, 86, 45, 0.45);
+  box-shadow: 0 0 0 4px rgba(241, 100, 54, 0.12);
+}
+
+.grid-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+.badge-success {
+  background-color: rgba(31, 138, 96, 0.1);
+  color: var(--amz-success);
+}
+
+.badge-danger {
+  background-color: rgba(200, 79, 50, 0.12);
+  color: var(--amz-danger);
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: min(100%, calc(100% - 20px));
+  }
+
+  .page-container {
+    padding-top: 20px;
+  }
+}

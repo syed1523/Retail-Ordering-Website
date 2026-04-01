@@ -1,0 +1,48 @@
+/* This file contains the styles for the Sidebar component. */
+.sidebar {
+  width: 250px;
+  background-color: white;
+  border-right: 1px solid var(--amz-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-title {
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--amz-border);
+  color: var(--amz-text);
+}
+
+.sidebar-menu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-item {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 15px 20px;
+  color: var(--amz-text-light);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.sidebar-link:hover {
+  background-color: var(--amz-bg);
+  text-decoration: none;
+  color: var(--amz-text);
+}
+
+.sidebar-link.active {
+  background-color: #f7fafa;
+  color: var(--amz-text);
+  border-left: 4px solid var(--amz-orange);
+  font-weight: 600;
+}
